@@ -1,0 +1,65 @@
+<html>
+  <head>
+    <title>Review System</title>
+  </head>
+  <body>
+    <script src="assign.js"></script>
+    <style>
+      .container {
+        width: 45%;
+        background: rgb(233, 233, 233);
+        padding: 20px;
+        border-radius: 10px;
+        border: 2px solid;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+      .comment_box {
+        background: #fafafa;
+        padding: 15px;
+        margin-top: 15px;
+        border-left: 4px solid blue;
+        border-radius: 5px;
+      }
+
+      .comment_top {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 5px;
+        font-weight: bold;
+      }
+    </style>
+    <div class="container">
+      <h1>Review System</h1>
+
+      <input
+        type="text"
+        placeholder="Enter your username"
+        required
+        id="user"
+      /><br /><br />
+      <textarea
+        name="textarea"
+        id="txtarea"
+        rows="4"
+        placeholder="Enter your comment"
+        required
+      ></textarea
+      ><br /><br />
+      <select name="rating" id="rating">
+        <option value="" disabled selected>Select your rating !</option>
+        <option value="⭐">⭐</option>
+        <option value="⭐⭐">⭐⭐</option>
+        <option value="⭐⭐⭐">⭐⭐⭐</option>
+        <option value="⭐⭐⭐⭐">⭐⭐⭐⭐</option>
+        <option value="⭐⭐⭐⭐⭐">⭐⭐⭐⭐⭐</option>
+      </select>
+      ><br /><br />
+      <button onclick="showOutput()">Submit Review</button>
+    </div>
+
+    <div class="reviews_container">
+      <h2>Reviews</h2>
+      <div id="reviews"></div>
+    </div>
+  </body>
+</html>
